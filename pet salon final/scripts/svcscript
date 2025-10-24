@@ -1,0 +1,54 @@
+$(document).ready(function() {
+
+  // Service constructor
+  function Service(name, description, price, color) {
+    this.name = name;
+    this.description = description;
+    this.price = price;
+    this.color = color;
+  }
+
+  $("#serviceForm").on("submit", function(e) {
+    e.preventDefault();
+
+    let name = $("#serviceName").val().trim();
+    let description = $("#description").val().trim();
+    let price = $("#price").val().trim();
+    let color = $("#petColor").val().trim();
+
+    let isValid = true;
+
+    // Reset errors
+    $("input").removeClass("error");
+
+    // Validate inputs
+    if (name === "") { $("#serviceName").addClass("error"); isValid = false; }
+    if (description === "") { $("#description").addClass("error"); isValid = false; }
+    if (price === "") { $("#price").addClass("error"); isValid = false; }
+    if (color === "") { $("#petColor").addClass("error"); isValid = false; }
+
+    if (!isValid) return; // Highlight only, no alert()
+
+    // Create new Service
+    const newService = new Service(name, description, price, color);
+
+    // Display in cards
+    $("#servicesList").append(`
+      <div class="service-card">
+        <h3>${newService.name}</h3>
+        <p><strong>Description:</strong> ${newService.description}</p>
+        <p><strong>Price:</strong> $${newService.price}</p>
+        <p><strong>Theme:</strong> ${newService.color}</p>
+      </div>
+    `);
+
+    // Clear form & borders
+    $("#serviceForm")[0].reset();
+    $("input").removeClass("error");
+  });
+
+  // Remove red borders when user starts typing
+  $("input").on("input", function() {
+    $(this).removeClass("error");
+  });
+});

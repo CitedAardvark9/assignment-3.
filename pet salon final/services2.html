@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herbal Haven Pet Salon</title>
+  <link rel="stylesheet" href="./styles/svc.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="./scripts/" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🌿 Herbal Haven Pet Salon</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Register a New Service</h2>
+      <form id="serviceForm">
+        <label for="serviceName">Service Name</label>
+        <input type="text" id="serviceName" placeholder="e.g. Gentle Bath & Brush">
+
+        <label for="description">Description</label>
+        <input type="text" id="description" placeholder="e.g. Includes essential oils and detangling spray">
+
+        <label for="price">Price ($)</label>
+        <input type="number" id="price" placeholder="e.g. 30">
+
+        <label for="petColor">Preferred Pet Color Theme</label>
+        <input type="text" id="petColor" placeholder="e.g. Lavender Mist">
+
+        <div class="buttons">
+          <button type="submit" id="registerBtn">Register</button>
+          <button type="reset" id="cancelBtn">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="services-display">
+      <h2>Registered Services</h2>
+      <div id="servicesList" class="cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌱 Herbal Haven Pet Salon — Where Nature Meets Care</p>
+  </footer>
+</body>
+</html>

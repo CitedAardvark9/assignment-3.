@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Registration</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Service Registration</h1>
+    <h2>Register a New Service</h2>
+
+    <div class="form-container">
+        <form id="serviceForm">
+            <label for="serviceName">Service Name:</label><br>
+            <input type="text" id="serviceName" name="serviceName" placeholder="Enter service name"><br><br>
+
+            <label for="serviceDescription">Description:</label><br>
+            <textarea id="serviceDescription" name="serviceDescription" placeholder="Enter service description"></textarea><br><br>
+
+            <label for="servicePrice">Price ($):</label><br>
+            <input type="number" id="servicePrice" name="servicePrice" placeholder="Enter price"><br><br>
+
+            <button type="button" id="registerService">Register</button>
+            <button type="reset" id="resetForm">Reset</button>
+        </form>
+    </div>
+
+    <div id="serviceList">
+        <h3>Registered Services:</h3>
+        <ul id="services"></ul>
+    </div>
+
+    <script src="./scripts/script"></script>
+</body>
+</html>

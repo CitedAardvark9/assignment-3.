@@ -1,0 +1,105 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9f3;
+  color: #2d3a2f;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #8fb996;
+  color: #fff;
+  padding: 1rem 2rem;
+  text-align: center;
+  border-bottom: 3px solid #5e7c60;
+}
+
+nav a {
+  color: #f1f9f1;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem;
+}
+
+.form-section, .services-display {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #3b4a3f;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  border-radius: 8px;
+  border: 1px solid #cfd8cf;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+input:focus {
+  border-color: #8fb996;
+}
+
+.error {
+  border: 2px solid #d36b6b !important;
+  background-color: #fff3f3;
+}
+
+.buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background-color: #8fb996;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #729b7c;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.service-card {
+  background-color: #f3f7f3;
+  border-left: 4px solid #8fb996;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e8f0e8;
+  color: #3c4a3c;
+  font-size: 0.9rem;
+}
